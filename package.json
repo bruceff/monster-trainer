@@ -1,0 +1,27 @@
+{
+  "name": "monster-trainers",
+  "version": "0.1.0",
+  "description": "Monster Trainers - An open-source isometric monster collecting game inspired by Pokémon and Albion Online",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:web": "pnpm --filter @monster-trainers/web dev",
+    "build:web": "pnpm --filter @monster-trainers/web build",
+    "dev:server": "pnpm --filter @monster-trainers/server dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint"
+  },
+  "keywords": [
+    "game",
+    "phaser",
+    "isometric",
+    "monster-collector",
+    "open-source"
+  ],
+  "author": "Monster Trainers Community",
+  "license": "MIT",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
